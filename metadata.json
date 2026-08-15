@@ -1,0 +1,7 @@
+{
+  "name": "Élixir Deluxe Salon & Spa",
+  "description": "High-end luxury salon & spa featuring bespoke hair couture, master aesthetic skincare, nail studio, bridal suites, and seamless online appointment booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
